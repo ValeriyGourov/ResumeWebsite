@@ -11,15 +11,15 @@
     <PackageVersion Include="FluentAssertions" Version="8.11.0" />
     <PackageVersion Include="FluentAssertions.Analyzers" Version="0.34.1" />
     <PackageVersion Include="FluentValidation" Version="12.2.0" />
-    <PackageVersion Include="Microsoft.AspNetCore.Components" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.AspNetCore.Localization" Version="2.3.13" />
-    <PackageVersion Include="Microsoft.Extensions.Localization" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.Options" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.Extensions.Telemetry.Abstractions" Version="10.11.0" />
-    <PackageVersion Include="Microsoft.JSInterop" Version="10.0.13" />
-    <PackageVersion Include="Microsoft.VisualStudio.Threading" Version="18.12.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.AspNetCore.Localization" Version="2.3.15" />
+    <PackageVersion Include="Microsoft.Extensions.Localization" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.Extensions.Telemetry.Abstractions" Version="11.1.0" />
+    <PackageVersion Include="Microsoft.JSInterop" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.VisualStudio.Threading" Version="18.13.4" />
     <PackageVersion Include="Moq" Version="4.21.0" />
     <PackageVersion Include="Moq.AutoMock" Version="4.0.3" />
     <PackageVersion Include="QuestPDF" Version="2026.9.1" />
@@ -36,7 +36,7 @@
   <!--Пакеты, общие для всех проектов.-->
   <ItemGroup>
     <GlobalPackageReference Include="AsyncFixer" Version="2.1.0" />
-    <GlobalPackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.12.1" />
+    <GlobalPackageReference Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4" />
     <GlobalPackageReference Include="ParallelHelper" Version="3.6.1" />
     <GlobalPackageReference Include="Roslynator.Analyzers" Version="5.0.1" />
     <GlobalPackageReference Include="Roslynator.CodeAnalysis.Analyzers" Version="5.0.1" />
