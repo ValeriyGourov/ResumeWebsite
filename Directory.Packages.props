@@ -15,8 +15,6 @@
     <PackageVersion Include="Microsoft.AspNetCore.Components.Web" Version="11.0.1" />
     <PackageVersion Include="Microsoft.AspNetCore.Localization" Version="2.3.15" />
     <PackageVersion Include="Microsoft.Extensions.Localization" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="11.0.1" />
-    <PackageVersion Include="Microsoft.Extensions.Options" Version="11.0.1" />
     <PackageVersion Include="Microsoft.Extensions.Telemetry.Abstractions" Version="11.1.0" />
     <PackageVersion Include="Microsoft.JSInterop" Version="11.0.1" />
     <PackageVersion Include="Microsoft.VisualStudio.Threading" Version="18.13.4" />
